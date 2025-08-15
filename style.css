@@ -1,0 +1,50 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f5f5f5;
+}
+h1, h2 {
+    text-align: center;
+}
+nav {
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+#dashboardGantt, #plannerGantt {
+    overflow-x: auto;
+    border: 1px solid #ccc;
+    background: white;
+    margin: 20px;
+    padding: 10px;
+    white-space: nowrap;
+}
+.gantt-table {
+    border-collapse: collapse;
+    width: max-content;
+}
+.gantt-table th, .gantt-table td {
+    border: 1px solid #ccc;
+    min-width: 40px;
+    text-align: center;
+    padding: 4px;
+}
+.gantt-month {
+    background: #ddd;
+    font-weight: bold;
+}
+.gantt-day {
+    background: #eee;
+}
+.task-bar {
+    height: 20px;
+    margin: 1px 0;
+    border-radius: 3px;
+}

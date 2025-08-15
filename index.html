@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MGCP Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>MGCP Dashboard</h1>
+    <nav>
+        <a href="index.html">Dashboard</a> |
+        <a href="planner.html">Planner</a>
+    </nav>
+    <section>
+        <h2>Project Overview</h2>
+        <div id="dashboardGantt"></div>
+    </section>
+    <script src="script.js"></script>
+    <script>
+        renderGantt("dashboardGantt", sampleDashboardData);
+    </script>
+</body>
+</html>
